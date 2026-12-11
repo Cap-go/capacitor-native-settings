@@ -153,8 +153,6 @@ Browsers cannot open OS-level device settings screens. On Web, `open`, `openAndr
 
 The `example-app/` directory links to the plugin via `file:..` and provides an interactive picker for testing `open`, `openAndroid`, `openIOS`, and `getPluginVersion`.
 
-## API
-
 <!-- capgo-related-plugins:start -->
 ## Related Capgo Plugins
 
@@ -169,6 +167,8 @@ This plugin is a focused, lightweight package. If you need a broader native feat
 - [`@capgo/capacitor-permissions`](https://github.com/Cap-go/capacitor-permissions) ([docs](https://capgo.app/docs/plugins/permissions/)) — `capacitor-permissions` includes `openSettings` for app/notification settings; use `capacitor-native-settings` for 50+ specific Android/iOS settings screens.
 
 <!-- capgo-related-plugins:end -->
+
+## API
 
 <docgen-index>
 
