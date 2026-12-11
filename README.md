@@ -155,6 +155,21 @@ The `example-app/` directory links to the plugin via `file:..` and provides an i
 
 ## API
 
+<!-- capgo-related-plugins:start -->
+## Related Capgo Plugins
+
+### Need more features? Full-suite Capgo plugins
+
+This plugin is a focused, lightweight package. If you need a broader native feature set in one plugin:
+
+- [`@capgo/capacitor-intent-launcher`](https://github.com/Cap-go/capacitor-intent-launcher) ([docs](https://capgo.app/docs/plugins/intent-launcher/)) — Need more than Opening native iOS and Android system settings screens (Wi-Fi, Bluetooth, App Details, Notifications, Location, Accessibility, Battery, etc.)? `@capgo/capacitor-intent-launcher` includes this plus Arbitrary Android intents with custom actions/extras/flags/data/MIME types and activity results, launching third-party apps (`openApplication`), and reading installed app icons (`getApplicationIconAsync`).
+
+### Complementary Capgo plugins
+
+- [`@capgo/capacitor-permissions`](https://github.com/Cap-go/capacitor-permissions) ([docs](https://capgo.app/docs/plugins/permissions/)) — `capacitor-permissions` includes `openSettings` for app/notification settings; use `capacitor-native-settings` for 50+ specific Android/iOS settings screens.
+
+<!-- capgo-related-plugins:end -->
+
 <docgen-index>
 
 * [`open(...)`](#open)

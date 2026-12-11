@@ -1,0 +1,34 @@
+{
+  "selfRepo": "Cap-go/capacitor-native-settings",
+  "selfPlugin": "@capgo/capacitor-native-settings",
+  "peers": [
+    {
+      "peerRepo": "Cap-go/capacitor-intent-launcher",
+      "peerBranch": "main",
+      "peerPlugin": "@capgo/capacitor-intent-launcher",
+      "role": "subset",
+      "sharedScope": [
+        "Opening iOS and Android system settings screens safely"
+      ],
+      "outOfScope": [
+        "Arbitrary Android Activity intents, MIME/extras/flags, openApplication, getApplicationIconAsync"
+      ],
+      "lastReviewedPeerSha": "aa1598a0f0f1afbacb045280f091b2837bba2604",
+      "recordedAt": "2026-12-11T12:00:00.000Z"
+    },
+    {
+      "peerRepo": "Cap-go/capacitor-permissions",
+      "peerBranch": "main",
+      "peerPlugin": "@capgo/capacitor-permissions",
+      "role": "subset",
+      "sharedScope": [
+        "Opening app and notification settings screens on iOS and Android"
+      ],
+      "outOfScope": [
+        "Unified runtime permission check/request across 20+ device permissions"
+      ],
+      "lastReviewedPeerSha": "3e5a7d5e810074f2d33157af9f6b108e2d4a5475",
+      "recordedAt": "2026-12-11T12:00:00.000Z"
+    }
+  ]
+}
