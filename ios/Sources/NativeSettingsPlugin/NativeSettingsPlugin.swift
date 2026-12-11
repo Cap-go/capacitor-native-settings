@@ -3,7 +3,7 @@ import Capacitor
 
 @objc(NativeSettingsPlugin)
 public class NativeSettingsPlugin: CAPPlugin, CAPBridgedPlugin {
-    private let pluginVersion: String = "9.0.0"
+    private let pluginVersion: String = "9.0.1"
 
     public let identifier = "NativeSettingsPlugin"
     public let jsName = "NativeSettings"

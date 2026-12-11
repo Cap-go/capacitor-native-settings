@@ -1,6 +1,6 @@
 {
   "name": "@capgo/capacitor-native-settings",
-  "version": "9.0.0",
+  "version": "9.0.1",
   "description": "Capacitor plugin for opening native iOS and Android system settings screens with full TypeScript types.",
   "main": "dist/plugin.cjs.js",
   "module": "dist/esm/index.js",
