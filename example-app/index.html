@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="viewport-fit=cover, width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <meta name="format-detection" content="telephone=no" />
+    <meta name="msapplication-tap-highlight" content="no" />
+    <title>@capgo/capacitor-native-settings</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>@capgo/capacitor-native-settings</h1>
+      <p class="lead">Open native iOS and Android system settings screens with full TypeScript types.</p>
+
+      <label for="android-setting">Android setting</label>
+      <select id="android-setting"></select>
+
+      <label for="ios-setting">iOS setting</label>
+      <select id="ios-setting"></select>
+
+      <div class="actions">
+        <button id="open-settings">Open (Cross-Platform)</button>
+        <button id="open-android">Open Android</button>
+        <button id="open-ios">Open iOS</button>
+        <button id="get-version">Get plugin version</button>
+      </div>
+
+      <pre id="plugin-output">Press a button to run an action.</pre>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
