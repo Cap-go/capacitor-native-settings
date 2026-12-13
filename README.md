@@ -165,7 +165,6 @@ This plugin is a focused, lightweight package. If you need a broader native feat
 ### Complementary Capgo plugins
 
 - [`@capgo/capacitor-permissions`](https://github.com/Cap-go/capacitor-permissions) ([docs](https://capgo.app/docs/plugins/permissions/)) — `capacitor-permissions` includes `openSettings` for app/notification settings; use `capacitor-native-settings` for 50+ specific Android/iOS settings screens.
-
 <!-- capgo-related-plugins:end -->
 
 ## API
